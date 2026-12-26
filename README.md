@@ -13,7 +13,7 @@ I am also interested in AI agents for scientific discovery, particularly their a
 
 ## Publications
 
-[ICLR 2027] **PACE**: Progressive Affective Alignment for EEG Foundation Models · [OpenReview](https://openreview.net/forum?id=9QdMLgXMOk)
+**[ICLR 2027]** PACE: Progressive Affective Alignment for EEG Foundation Models · [OpenReview](https://openreview.net/forum?id=9QdMLgXMOk)
 
 ## Beyond Research
 
