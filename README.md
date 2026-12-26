@@ -19,7 +19,7 @@ A Codex skill for auditing, filtering and windowing EEG, quality masks and Lance
 
 ### [EEG-Amplitude-Analyzer](https://github.com/Aaron61073/EEG-Amplitude-Analyzer)
 
-Compares EEG clipping thresholds using NumPy, with Markdown/JSON reports and optional plots. Includes a simulated-recording example.
+Compares EEG clipping thresholds using NumPy, with Markdown/JSON reports and optional plots. 
 
 ### [Go1_SSVEP](https://github.com/Aaron61073/Go1_SSVEP)
 
