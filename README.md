@@ -3,7 +3,7 @@
 Second-year undergraduate in Biomedical Engineering at the **[SUSTech–King’s School of Medicine](https://www.kcl.ac.uk/lsm/sustech/sustech-kings-school-of-medicine)**
 
 **Affiliation** · Undergraduate student at [NCC Lab](https://github.com/ncclab-sustech), mentored by [Prof. Quanying Liu](https://www.sustech.edu.cn/en/faculties/liuquanying.html) and [Prof. Xinke Shen](https://www.sustech.edu.cn/en/faculties/shenxinke.html)  
-**Internship** · Research Intern at [Omni-Intel](https://github.com/Omni-Intel)
+**Internship** · Research Intern at [Omni-Intel](https://github.com/Omni-Intel) · [Website](https://omni-intel.cn/)
 
 ## Research Interests
 
