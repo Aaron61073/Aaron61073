@@ -1,4 +1,4 @@
-# Zhifei Wang
+# Hi, I am Zhifei Wang
 
 Second-year undergraduate in Biomedical Engineering at the **[SUSTech–King’s School of Medicine](https://www.kcl.ac.uk/lsm/sustech/sustech-kings-school-of-medicine)**
 
