@@ -15,7 +15,7 @@ I am also interested in AI agents for scientific discovery, particularly their a
 
 **[ICLR 2027]** PACE: Progressive Affective Alignment for EEG Foundation Models · [OpenReview](https://openreview.net/forum?id=9QdMLgXMOk)
 
-### Beyond Research
+## Beyond Research
 
 I enjoy collecting vinyl records and playing basketball. I'm a big fan of Eason Chan and The Beatles, and I have a particular fondness for classical piano music, especially the works of Chopin, Liszt, and Debussy.
 
