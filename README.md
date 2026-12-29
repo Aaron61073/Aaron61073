@@ -5,8 +5,6 @@ Second-year undergraduate in **Biomedical Engineering** at the **[SUSTech–King
 **Research** · [NCC Lab](https://github.com/ncclab-sustech), mentored by [Prof. Quanying Liu](https://www.sustech.edu.cn/en/faculties/liuquanying.html) and [Prof. Xinke Shen](https://www.sustech.edu.cn/en/faculties/shenxinke.html).  
 **Internship** · Research Intern at [Omni-Intel](https://omni-intel.cn/).
 
-**Email** · `k25158757@kcl.ac.uk` · `wangzf1874@gmail.com`
-
 ## Research Interests
 
 My research focuses on EEG foundation models, neural decoding, and affective computing. I am particularly interested in learning generalisable neural representations of affective and cognitive states across individuals, datasets, and experimental paradigms.
@@ -20,3 +18,8 @@ I am also interested in AI agents for scientific discovery, particularly their a
 ### Beyond Research
 
 I enjoy collecting vinyl records and playing basketball. I'm a big fan of Eason Chan and The Beatles, and I have a particular fondness for classical piano music, especially the works of Chopin, Liszt, and Debussy.
+
+## Links
+
+- KCL: k25158757&#64;kcl.ac.uk
+- Gmail: wangzf1874&#64;gmail.com
