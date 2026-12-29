@@ -21,5 +21,5 @@ I enjoy collecting vinyl records and playing basketball. I'm a big fan of Eason 
 
 ## Links
 
-- KCL: k25158757&#64;kcl.ac.uk
-- Gmail: wangzf1874&#64;gmail.com
+- KCL: k25158757<span>@</span>kcl.ac.uk
+- Gmail: wangzf1874<span>@</span>gmail.com
