@@ -5,7 +5,7 @@ Second-year undergraduate in **Biomedical Engineering** at the **[SUSTech–King
 **Research** · [NCC Lab](https://github.com/ncclab-sustech), mentored by [Prof. Quanying Liu](https://www.sustech.edu.cn/en/faculties/liuquanying.html) and [Prof. Xinke Shen](https://www.sustech.edu.cn/en/faculties/shenxinke.html).  
 **Internship** · Research Intern at [Omni-Intel](https://omni-intel.cn/).
 
-**Links** · [KCL Email](mailto:k25158757@kcl.ac.uk) · [Gmail](mailto:wangzf1874@gmail.com)
+**Email** · `k25158757@kcl.ac.uk` · `wangzf1874@gmail.com`
 
 ## Research Interests
 
