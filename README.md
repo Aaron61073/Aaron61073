@@ -21,5 +21,6 @@ I enjoy collecting vinyl records and playing basketball. I'm a big fan of Eason 
 
 ## Links
 
+- [12511416@mail.sustech.edu.cn](mailto:12511416@mail.sustech.edu.cn)
 - [k25158757@kcl.ac.uk](mailto:k25158757@kcl.ac.uk)
 - [wangzf1874@gmail.com](mailto:wangzf1874@gmail.com)
